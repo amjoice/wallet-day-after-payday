@@ -24,8 +24,11 @@ wallet first-person voice, and a twist at the end:
 10. Twenty-four hours ago I was fat with $2,900; now I'm a leather envelope
     for a $4.17 balance and a coupon that expired in February.
 
-Sparring notes: the layover metaphor (2) and the museum display (1) beat the
-generic drafts; specific amounts that add up beat round-number lists; the
-'just eggs' Costco detail (1) is the most specific single purchase. Evolve
-by combining the layover frame with the Costco detail and an exact
-remaining balance, and make the arithmetic cohere.
+Verdict after sparring every candidate against the others: candidate 2's
+layover frame is the strongest structure (the wallet as a transit stop, not
+a vault), candidate 1's $86 'just eggs' Costco run is the single most
+specific and relatable purchase, and an exact remaining balance ($11.43
+from candidate 5) lands the twist better than 'three coins'. The generic
+v1 line in the first commit loses to all ten. Final evolved line combines
+layover + landlord + Klarna + Costco, with amounts that add up:
+$1,450 + $212 + $86 = $1,748 out of a $1,759 paycheck, $11.43 kept.

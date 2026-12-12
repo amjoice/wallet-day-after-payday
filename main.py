@@ -1,10 +1,17 @@
-"""Your Wallet the Day After Payday: One Honest Line (v1 draft)."""
+"""Your Wallet the Day After Payday: One Honest Line.
+
+Final line, evolved from the candidate pool in candidates.md: the layover
+frame won the pairwise sparring, the 'just eggs' Costco run was the most
+specific purchase, and the amounts cohere (1450 + 212 + 86 = 1748, leaving
+about eleven dollars of a $1,759 paycheck).
+"""
 
 import os
 
 LINE = (
-    "I was rich yesterday, but rent and bills and a little treat took "
-    "almost everything, so now I am basically empty until next payday."
+    "Payday was just a layover: $1,450 to the landlord, $212 to Klarna, "
+    "$86 for 'just eggs' at Costco — I held your $1,759 for six hours "
+    "and kept $11.43."
 )
 
 
